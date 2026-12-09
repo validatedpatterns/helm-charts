@@ -181,7 +181,7 @@ qeCIPipelines:
         - hypershift-aws-credentials-file
       extraHelmOpts: "--set global.hypershift.createBucket=false,global.hypershift.oidc.region=us-west-2,global.hypershift.oidc.bucketName=hypershift-vp-ci"
 
-    ragllm:
+    rag-llm-gitops:
       repo: https://github.com/validatedpatterns/rag-llm-gitops.git
       platforms:
         aws: {}
@@ -189,6 +189,32 @@ qeCIPipelines:
       flavors:
         single:
           clusterGroup: ci
+      ocp_versions:
+        - "4.22"
+
+    rag-quickstart:
+      repo: https://github.com/validatedpatterns-sandbox/ai-quickstart-rag.git
+      platforms:
+        aws: {}
+      flavors:
+        single:
+          clusterGroup: prod
+      ocp_versions:
+        - "4.22"
+      secrets:
+        - rag-quickstart-secret-values-file
+
+    maas-quickstart:
+      repo: https://github.com/validatedpatterns-sandbox/ai-quickstart-maas-code-assistant.git
+      platforms:
+        aws: {}
+      flavors:
+        single:
+          clusterGroup: prod
+      ocp_versions:
+        - "4.22"
+      secrets:
+        - maas-quickstart-secret-values-file
 
   patternsOperator:
     baseUploadRegistry: quay.io/validatedpatterns/vp-qe-ci
@@ -220,6 +246,8 @@ qeCIPipelines:
     # TODO these are running on a weekly sched. instead of bi-weekly/monthly for the transitioning phase
 
     ## MCG
+    - pipeline: mcg-aws-5-0-multi
+      cron: "0 5 * * 4" # Thu 5:00 UTC
     - pipeline: mcg-aws-4-22-multi
       cron: "0 6 * * 4" # Thu 6:00 UTC
     - pipeline: mcg-aws-4-21-multi
@@ -235,6 +263,8 @@ qeCIPipelines:
     - pipeline: mcg-aws-4-21-single
       cron: "0 8 * * 4" # Thu 8:00 UTC
     - pipeline: mcg-aws-4-22-single
+      cron: "0 9 * * 4" # Thu 9:00 UTC
+    - pipeline: mcg-aws-5-0-single
       cron: "0 9 * * 4" # Thu 9:00 UTC
 
     ## MCG - HCP
@@ -276,3 +306,17 @@ qeCIPipelines:
       cron: "0 9 22-28 * 3" # 4th Wed of month 9:00 UTC
     - pipeline: ramen-aws-4-22-multi-dr
       cron: "0 12 22-28 * 3" # 4th Wed of month 12:00 UTC
+
+    ## RAG LLM GitOps
+    - pipeline: rag-llm-gitops-aws-4-22-single
+      cron: "0 15 * * 3" # Wed 15:00 UTC
+    - pipeline: rag-llm-gitops-azure-4-22-single
+      cron: "0 15 * * 3" # Wed 15:00 UTC
+
+    ## RAG Quickstart
+    - pipeline: rag-quickstart-aws-4-22-single
+      cron: "0 18 * * 4" # Thu 18:00 UTC
+
+    ## MaaS Quickstart
+    - pipeline: maas-quickstart-aws-4-22-single
+      cron: "0 18 * * 5" # Fri 18:00 UTC

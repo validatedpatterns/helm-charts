@@ -1,6 +1,6 @@
 # cluster-pipelines
 
-![Version: 0.0.21](https://img.shields.io/badge/Version-0.0.21-informational?style=flat-square)
+![Version: 0.0.22](https://img.shields.io/badge/Version-0.0.22-informational?style=flat-square)
 
 A Helm chart that deploys cluster provisioning pipelines
 
@@ -126,50 +126,54 @@ This chart is used to serve as the template for Validated Patterns Charts
 | qeCIPipelines.scheduleDefaults.taskTimeout | string | `"2h"` |  |
 | qeCIPipelines.scheduleDefaults.timeout | string | `"3h"` |  |
 | qeCIPipelines.scheduleDefaults.workspaceStorage | string | `"1Gi"` |  |
-| qeCIPipelines.schedules[0].cron | string | `"0 6 * * 4"` |  |
-| qeCIPipelines.schedules[0].pipeline | string | `"mcg-aws-4-22-multi"` |  |
-| qeCIPipelines.schedules[10].cron | string | `"0 6 * * 5"` |  |
-| qeCIPipelines.schedules[10].pipeline | string | `"ansible-edge-aws-4-20-single"` |  |
-| qeCIPipelines.schedules[11].cron | string | `"0 6 * * 5"` |  |
-| qeCIPipelines.schedules[11].pipeline | string | `"ansible-edge-aws-4-21-single"` |  |
-| qeCIPipelines.schedules[12].cron | string | `"0 7 * * 5"` |  |
-| qeCIPipelines.schedules[12].pipeline | string | `"ansible-edge-aws-4-22-single"` |  |
-| qeCIPipelines.schedules[13].cron | string | `"0 8 * * 4"` |  |
-| qeCIPipelines.schedules[13].pipeline | string | `"travelops-aws-4-20-single"` |  |
-| qeCIPipelines.schedules[14].cron | string | `"0 8 * * 4"` |  |
-| qeCIPipelines.schedules[14].pipeline | string | `"travelops-aws-4-21-single"` |  |
-| qeCIPipelines.schedules[15].cron | string | `"0 9 * * 4"` |  |
-| qeCIPipelines.schedules[15].pipeline | string | `"travelops-aws-4-22-single"` |  |
+| qeCIPipelines.schedules[0].cron | string | `"0 5 * * 4"` |  |
+| qeCIPipelines.schedules[0].pipeline | string | `"mcg-aws-5-0-multi"` |  |
+| qeCIPipelines.schedules[10].cron | string | `"0 10 * * 4"` |  |
+| qeCIPipelines.schedules[10].pipeline | string | `"mcg-aws-4-21-hosted"` |  |
+| qeCIPipelines.schedules[11].cron | string | `"0 10 * * 4"` |  |
+| qeCIPipelines.schedules[11].pipeline | string | `"mcg-aws-4-22-hosted"` |  |
+| qeCIPipelines.schedules[12].cron | string | `"0 6 * * 5"` |  |
+| qeCIPipelines.schedules[12].pipeline | string | `"ansible-edge-aws-4-20-single"` |  |
+| qeCIPipelines.schedules[13].cron | string | `"0 6 * * 5"` |  |
+| qeCIPipelines.schedules[13].pipeline | string | `"ansible-edge-aws-4-21-single"` |  |
+| qeCIPipelines.schedules[14].cron | string | `"0 7 * * 5"` |  |
+| qeCIPipelines.schedules[14].pipeline | string | `"ansible-edge-aws-4-22-single"` |  |
+| qeCIPipelines.schedules[15].cron | string | `"0 8 * * 4"` |  |
+| qeCIPipelines.schedules[15].pipeline | string | `"travelops-aws-4-20-single"` |  |
 | qeCIPipelines.schedules[16].cron | string | `"0 8 * * 4"` |  |
-| qeCIPipelines.schedules[16].pipeline | string | `"hypershift-aws-4-20-single"` |  |
-| qeCIPipelines.schedules[17].cron | string | `"0 8 * * 4"` |  |
-| qeCIPipelines.schedules[17].pipeline | string | `"hypershift-aws-4-21-single"` |  |
-| qeCIPipelines.schedules[18].cron | string | `"0 9 * * 4"` |  |
-| qeCIPipelines.schedules[18].pipeline | string | `"hypershift-aws-4-22-single"` |  |
-| qeCIPipelines.schedules[19].cron | string | `"0 6 22-28 * 3"` |  |
-| qeCIPipelines.schedules[19].pipeline | string | `"ramen-aws-4-20-multi-dr"` |  |
+| qeCIPipelines.schedules[16].pipeline | string | `"travelops-aws-4-21-single"` |  |
+| qeCIPipelines.schedules[17].cron | string | `"0 9 * * 4"` |  |
+| qeCIPipelines.schedules[17].pipeline | string | `"travelops-aws-4-22-single"` |  |
+| qeCIPipelines.schedules[18].cron | string | `"0 8 * * 4"` |  |
+| qeCIPipelines.schedules[18].pipeline | string | `"hypershift-aws-4-20-single"` |  |
+| qeCIPipelines.schedules[19].cron | string | `"0 8 * * 4"` |  |
+| qeCIPipelines.schedules[19].pipeline | string | `"hypershift-aws-4-21-single"` |  |
 | qeCIPipelines.schedules[1].cron | string | `"0 6 * * 4"` |  |
-| qeCIPipelines.schedules[1].pipeline | string | `"mcg-aws-4-21-multi"` |  |
-| qeCIPipelines.schedules[20].cron | string | `"0 9 22-28 * 3"` |  |
-| qeCIPipelines.schedules[20].pipeline | string | `"ramen-aws-4-21-multi-dr"` |  |
-| qeCIPipelines.schedules[21].cron | string | `"0 12 22-28 * 3"` |  |
-| qeCIPipelines.schedules[21].pipeline | string | `"ramen-aws-4-22-multi-dr"` |  |
-| qeCIPipelines.schedules[2].cron | string | `"0 7 * * 4"` |  |
-| qeCIPipelines.schedules[2].pipeline | string | `"mcg-azure-4-20-multi"` |  |
+| qeCIPipelines.schedules[1].pipeline | string | `"mcg-aws-4-22-multi"` |  |
+| qeCIPipelines.schedules[20].cron | string | `"0 9 * * 4"` |  |
+| qeCIPipelines.schedules[20].pipeline | string | `"hypershift-aws-4-22-single"` |  |
+| qeCIPipelines.schedules[21].cron | string | `"0 6 22-28 * 3"` |  |
+| qeCIPipelines.schedules[21].pipeline | string | `"ramen-aws-4-20-multi-dr"` |  |
+| qeCIPipelines.schedules[22].cron | string | `"0 9 22-28 * 3"` |  |
+| qeCIPipelines.schedules[22].pipeline | string | `"ramen-aws-4-21-multi-dr"` |  |
+| qeCIPipelines.schedules[23].cron | string | `"0 12 22-28 * 3"` |  |
+| qeCIPipelines.schedules[23].pipeline | string | `"ramen-aws-4-22-multi-dr"` |  |
+| qeCIPipelines.schedules[2].cron | string | `"0 6 * * 4"` |  |
+| qeCIPipelines.schedules[2].pipeline | string | `"mcg-aws-4-21-multi"` |  |
 | qeCIPipelines.schedules[3].cron | string | `"0 7 * * 4"` |  |
-| qeCIPipelines.schedules[3].pipeline | string | `"mcg-gcp-4-21-multi"` |  |
-| qeCIPipelines.schedules[4].cron | string | `"0 8 * * 4"` |  |
-| qeCIPipelines.schedules[4].pipeline | string | `"mcg-aws-4-20-single"` |  |
+| qeCIPipelines.schedules[3].pipeline | string | `"mcg-azure-4-20-multi"` |  |
+| qeCIPipelines.schedules[4].cron | string | `"0 7 * * 4"` |  |
+| qeCIPipelines.schedules[4].pipeline | string | `"mcg-gcp-4-21-multi"` |  |
 | qeCIPipelines.schedules[5].cron | string | `"0 8 * * 4"` |  |
-| qeCIPipelines.schedules[5].pipeline | string | `"mcg-aws-4-21-single"` |  |
-| qeCIPipelines.schedules[6].cron | string | `"0 9 * * 4"` |  |
-| qeCIPipelines.schedules[6].pipeline | string | `"mcg-aws-4-22-single"` |  |
+| qeCIPipelines.schedules[5].pipeline | string | `"mcg-aws-4-20-single"` |  |
+| qeCIPipelines.schedules[6].cron | string | `"0 8 * * 4"` |  |
+| qeCIPipelines.schedules[6].pipeline | string | `"mcg-aws-4-21-single"` |  |
 | qeCIPipelines.schedules[7].cron | string | `"0 9 * * 4"` |  |
-| qeCIPipelines.schedules[7].pipeline | string | `"mcg-aws-4-20-hosted"` |  |
-| qeCIPipelines.schedules[8].cron | string | `"0 10 * * 4"` |  |
-| qeCIPipelines.schedules[8].pipeline | string | `"mcg-aws-4-21-hosted"` |  |
-| qeCIPipelines.schedules[9].cron | string | `"0 10 * * 4"` |  |
-| qeCIPipelines.schedules[9].pipeline | string | `"mcg-aws-4-22-hosted"` |  |
+| qeCIPipelines.schedules[7].pipeline | string | `"mcg-aws-4-22-single"` |  |
+| qeCIPipelines.schedules[8].cron | string | `"0 9 * * 4"` |  |
+| qeCIPipelines.schedules[8].pipeline | string | `"mcg-aws-5-0-single"` |  |
+| qeCIPipelines.schedules[9].cron | string | `"0 9 * * 4"` |  |
+| qeCIPipelines.schedules[9].pipeline | string | `"mcg-aws-4-20-hosted"` |  |
 | serviceAccount.create | bool | `true` |  |
 | serviceAccount.name | string | `"provisioner"` |  |
 | serviceAccount.namespace | string | `"cluster-provisioning"` |  |
