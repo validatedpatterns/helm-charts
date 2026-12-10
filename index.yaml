@@ -4947,6 +4947,19 @@ entries:
       version: 0.1.0
   trustee:
     - apiVersion: v2
+      created: "2026-12-10T00:34:15Z"
+      description: A Helm chart to provide an opinionated deployment of Trustee in a validated pattern
+      digest: d0442c2b4707588dcde3ced6a3530d814e7e994110e3498c37b09dbd6208aea7
+      keywords:
+        - pattern
+        - trustee
+        - confidential-computing
+        - confidential-containers
+      name: trustee
+      urls:
+        - https://github.com/validatedpatterns/helm-charts/releases/download/main/trustee-0.12.0.tgz
+      version: 0.12.0
+    - apiVersion: v2
       created: "2026-11-25T04:21:23Z"
       description: A Helm chart to provide an opinionated deployment of Trustee in a validated pattern
       digest: d4961a9f3fc2b38dd30ac73d400c7c21dc200336ca03d83cc497809e3a12004c
@@ -5580,4 +5593,4 @@ entries:
       urls:
         - https://github.com/validatedpatterns/helm-charts/releases/download/main/ztwim-0.1.1.tgz
       version: 0.1.1
-generated: "2026-12-09T13:20:40.230361028Z"
+generated: "2026-12-10T00:38:01.689967755Z"

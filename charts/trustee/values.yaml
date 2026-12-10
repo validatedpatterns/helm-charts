@@ -72,6 +72,26 @@ kbs:
     # Must match the filename portion of the file:// URL in collateralService.
     collateralFileName: "platform_collaterals.json"
 
+  # Attestation policy TCB handling (TDX hardware trust claim tiering)
+  attestationPolicy:
+    tdx:
+      # Explicit TCB-weakening overrides. EMPTY/UNSET = strict mode:
+      # hardware trust claim = 2 only when tcb_status == "UpToDate".
+      # The override tiers below deliberately apply to ANY non-UpToDate
+      # tcb_status (OutOfDate, ConfigurationNeeded, ...), not only
+      # "OutOfDate".
+      # When minimumTcbDate is set (RFC3339, e.g. "2025-08-13T00:00:00Z"),
+      # a TCB with any non-UpToDate tcb_status whose tcb_date >= this date
+      # passes with hardware = 3.
+      minimumTcbDate: ""
+      # When allowedAdvisoryIds is set (list of Intel advisory IDs, e.g.
+      # ["INTEL-SA-00837"]), a TCB with any non-UpToDate tcb_status whose
+      # advisory_ids are all in this list passes with hardware = 4.
+      # Fails closed: missing, empty, or malformed advisory evidence does
+      # NOT qualify for this tier (an OutOfDate TCB with no advisories
+      # needs minimumTcbDate instead).
+      allowedAdvisoryIds: []
+
   # AMD SEV-SNP bare metal attestation configuration
   snp:
     # Enable SNP attestation (VCEK certificate verification)
