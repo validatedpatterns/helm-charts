@@ -2585,6 +2585,58 @@ entries:
   gitea:
     - apiVersion: v2
       appVersion: 1.22.6
+      created: "2026-12-10T21:14:52Z"
+      dependencies:
+        - condition: postgresql.enabled
+          name: postgresql
+          repository: oci://registry-1.docker.io/bitnamicharts
+          version: 15.5.38
+        - condition: postgresql-ha.enabled
+          name: postgresql-ha
+          repository: oci://registry-1.docker.io/bitnamicharts
+          version: 14.3.10
+        - condition: redis-cluster.enabled
+          name: redis-cluster
+          repository: oci://registry-1.docker.io/bitnamicharts
+          version: 10.3.0
+        - condition: redis.enabled
+          name: redis
+          repository: oci://registry-1.docker.io/bitnamicharts
+          version: 19.6.4
+      description: Gitea Helm chart for Kubernetes adapted for VP
+      digest: ab59c2a8853dc0076b2e6dc608eda90741b715fd2de7ed9601f465c3dc9718ed
+      icon: https://gitea.com/assets/img/logo.svg
+      keywords:
+        - git
+        - issue tracker
+        - code review
+        - wiki
+        - gitea
+        - gogs
+      maintainers:
+        - email: charlie@charliedrage.com
+          name: Charlie Drage
+        - email: maintainers@gitea.io
+          name: Gitea Authors
+        - email: konrad.lother@novum-rgi.de
+          name: Konrad Lother
+        - email: lucas.hahn@novum-rgi.de
+          name: Lucas Hahn
+        - email: sk.bunsenbrenner@gmail.com
+          name: Steven Kriegler
+        - email: patrick.schratz@gmail.com
+          name: Patrick Schratz
+      name: gitea
+      sources:
+        - https://gitea.com/gitea/helm-chart
+        - https://github.com/go-gitea/gitea
+        - https://hub.docker.com/r/gitea/gitea/
+      type: application
+      urls:
+        - https://github.com/validatedpatterns/helm-charts/releases/download/main/gitea-0.0.5.tgz
+      version: 0.0.5
+    - apiVersion: v2
+      appVersion: 1.22.6
       created: "2026-04-17T07:06:11Z"
       dependencies:
         - condition: postgresql.enabled
@@ -5593,4 +5645,4 @@ entries:
       urls:
         - https://github.com/validatedpatterns/helm-charts/releases/download/main/ztwim-0.1.1.tgz
       version: 0.1.1
-generated: "2026-12-10T00:38:01.689967755Z"
+generated: "2026-12-10T21:17:49.133254193Z"
