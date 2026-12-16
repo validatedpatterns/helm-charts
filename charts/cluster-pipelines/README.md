@@ -1,6 +1,6 @@
 # cluster-pipelines
 
-![Version: 0.0.22](https://img.shields.io/badge/Version-0.0.22-informational?style=flat-square)
+![Version: 0.0.23](https://img.shields.io/badge/Version-0.0.23-informational?style=flat-square)
 
 A Helm chart that deploys cluster provisioning pipelines
 
@@ -79,14 +79,28 @@ This chart is used to serve as the template for Validated Patterns Charts
 | qeCIPipelines.patterns.layered-zero.flavors.single | object | `{}` |  |
 | qeCIPipelines.patterns.layered-zero.repo | string | `"https://github.com/darkdoc/layered-zero-trust.git"` |  |
 | qeCIPipelines.patterns.layered-zero.revision | string | `"pipeline_test"` |  |
+| qeCIPipelines.patterns.maas-quickstart.flavors.single.clusterGroup | string | `"prod"` |  |
+| qeCIPipelines.patterns.maas-quickstart.ocp_versions[0] | string | `"4.22"` |  |
+| qeCIPipelines.patterns.maas-quickstart.ocp_versions[1] | string | `"5.0"` |  |
+| qeCIPipelines.patterns.maas-quickstart.platforms.aws | object | `{}` |  |
+| qeCIPipelines.patterns.maas-quickstart.repo | string | `"https://github.com/validatedpatterns-sandbox/ai-quickstart-maas-code-assistant.git"` |  |
+| qeCIPipelines.patterns.maas-quickstart.secrets[0] | string | `"maas-quickstart-secret-values-file"` |  |
 | qeCIPipelines.patterns.mcg.flavors.hosted.clusterGroup | string | `"standalone"` |  |
 | qeCIPipelines.patterns.mcg.flavors.multi | object | `{}` |  |
 | qeCIPipelines.patterns.mcg.flavors.single.clusterGroup | string | `"standalone"` |  |
 | qeCIPipelines.patterns.mcg.repo | string | `"https://github.com/validatedpatterns/multicloud-gitops.git"` |  |
-| qeCIPipelines.patterns.ragllm.flavors.single.clusterGroup | string | `"ci"` |  |
-| qeCIPipelines.patterns.ragllm.platforms.aws | object | `{}` |  |
-| qeCIPipelines.patterns.ragllm.platforms.azure | object | `{}` |  |
-| qeCIPipelines.patterns.ragllm.repo | string | `"https://github.com/validatedpatterns/rag-llm-gitops.git"` |  |
+| qeCIPipelines.patterns.rag-llm-gitops.flavors.single.clusterGroup | string | `"ci"` |  |
+| qeCIPipelines.patterns.rag-llm-gitops.ocp_versions[0] | string | `"4.22"` |  |
+| qeCIPipelines.patterns.rag-llm-gitops.ocp_versions[1] | string | `"5.0"` |  |
+| qeCIPipelines.patterns.rag-llm-gitops.platforms.aws | object | `{}` |  |
+| qeCIPipelines.patterns.rag-llm-gitops.platforms.azure | object | `{}` |  |
+| qeCIPipelines.patterns.rag-llm-gitops.repo | string | `"https://github.com/validatedpatterns/rag-llm-gitops.git"` |  |
+| qeCIPipelines.patterns.rag-quickstart.flavors.single.clusterGroup | string | `"prod"` |  |
+| qeCIPipelines.patterns.rag-quickstart.ocp_versions[0] | string | `"4.22"` |  |
+| qeCIPipelines.patterns.rag-quickstart.ocp_versions[1] | string | `"5.0"` |  |
+| qeCIPipelines.patterns.rag-quickstart.platforms.aws | object | `{}` |  |
+| qeCIPipelines.patterns.rag-quickstart.repo | string | `"https://github.com/validatedpatterns-sandbox/ai-quickstart-rag.git"` |  |
+| qeCIPipelines.patterns.rag-quickstart.secrets[0] | string | `"rag-quickstart-secret-values-file"` |  |
 | qeCIPipelines.patterns.ramen.flavors.multi-dr.clusterGroup | string | `"odf"` |  |
 | qeCIPipelines.patterns.ramen.networking.hub.clusterHostPrefix | int | `23` |  |
 | qeCIPipelines.patterns.ramen.networking.hub.clusterNetworkCidr | string | `"10.128.0.0/14"` |  |
@@ -138,28 +152,52 @@ This chart is used to serve as the template for Validated Patterns Charts
 | qeCIPipelines.schedules[13].pipeline | string | `"ansible-edge-aws-4-21-single"` |  |
 | qeCIPipelines.schedules[14].cron | string | `"0 7 * * 5"` |  |
 | qeCIPipelines.schedules[14].pipeline | string | `"ansible-edge-aws-4-22-single"` |  |
-| qeCIPipelines.schedules[15].cron | string | `"0 8 * * 4"` |  |
-| qeCIPipelines.schedules[15].pipeline | string | `"travelops-aws-4-20-single"` |  |
+| qeCIPipelines.schedules[15].cron | string | `"0 7 * * 5"` |  |
+| qeCIPipelines.schedules[15].pipeline | string | `"ansible-edge-aws-5-0-single"` |  |
 | qeCIPipelines.schedules[16].cron | string | `"0 8 * * 4"` |  |
-| qeCIPipelines.schedules[16].pipeline | string | `"travelops-aws-4-21-single"` |  |
-| qeCIPipelines.schedules[17].cron | string | `"0 9 * * 4"` |  |
-| qeCIPipelines.schedules[17].pipeline | string | `"travelops-aws-4-22-single"` |  |
-| qeCIPipelines.schedules[18].cron | string | `"0 8 * * 4"` |  |
-| qeCIPipelines.schedules[18].pipeline | string | `"hypershift-aws-4-20-single"` |  |
-| qeCIPipelines.schedules[19].cron | string | `"0 8 * * 4"` |  |
-| qeCIPipelines.schedules[19].pipeline | string | `"hypershift-aws-4-21-single"` |  |
+| qeCIPipelines.schedules[16].pipeline | string | `"travelops-aws-4-20-single"` |  |
+| qeCIPipelines.schedules[17].cron | string | `"0 8 * * 4"` |  |
+| qeCIPipelines.schedules[17].pipeline | string | `"travelops-aws-4-21-single"` |  |
+| qeCIPipelines.schedules[18].cron | string | `"0 9 * * 4"` |  |
+| qeCIPipelines.schedules[18].pipeline | string | `"travelops-aws-4-22-single"` |  |
+| qeCIPipelines.schedules[19].cron | string | `"0 9 * * 4"` |  |
+| qeCIPipelines.schedules[19].pipeline | string | `"travelops-aws-5-0-single"` |  |
 | qeCIPipelines.schedules[1].cron | string | `"0 6 * * 4"` |  |
 | qeCIPipelines.schedules[1].pipeline | string | `"mcg-aws-4-22-multi"` |  |
-| qeCIPipelines.schedules[20].cron | string | `"0 9 * * 4"` |  |
-| qeCIPipelines.schedules[20].pipeline | string | `"hypershift-aws-4-22-single"` |  |
-| qeCIPipelines.schedules[21].cron | string | `"0 6 22-28 * 3"` |  |
-| qeCIPipelines.schedules[21].pipeline | string | `"ramen-aws-4-20-multi-dr"` |  |
-| qeCIPipelines.schedules[22].cron | string | `"0 9 22-28 * 3"` |  |
-| qeCIPipelines.schedules[22].pipeline | string | `"ramen-aws-4-21-multi-dr"` |  |
-| qeCIPipelines.schedules[23].cron | string | `"0 12 22-28 * 3"` |  |
-| qeCIPipelines.schedules[23].pipeline | string | `"ramen-aws-4-22-multi-dr"` |  |
+| qeCIPipelines.schedules[20].cron | string | `"0 8 * * 4"` |  |
+| qeCIPipelines.schedules[20].pipeline | string | `"hypershift-aws-4-20-single"` |  |
+| qeCIPipelines.schedules[21].cron | string | `"0 8 * * 4"` |  |
+| qeCIPipelines.schedules[21].pipeline | string | `"hypershift-aws-4-21-single"` |  |
+| qeCIPipelines.schedules[22].cron | string | `"0 9 * * 4"` |  |
+| qeCIPipelines.schedules[22].pipeline | string | `"hypershift-aws-4-22-single"` |  |
+| qeCIPipelines.schedules[23].cron | string | `"0 9 * * 4"` |  |
+| qeCIPipelines.schedules[23].pipeline | string | `"hypershift-aws-5-0-single"` |  |
+| qeCIPipelines.schedules[24].cron | string | `"0 6 22-28 * 3"` |  |
+| qeCIPipelines.schedules[24].pipeline | string | `"ramen-aws-4-20-multi-dr"` |  |
+| qeCIPipelines.schedules[25].cron | string | `"0 9 22-28 * 3"` |  |
+| qeCIPipelines.schedules[25].pipeline | string | `"ramen-aws-4-21-multi-dr"` |  |
+| qeCIPipelines.schedules[26].cron | string | `"0 12 22-28 * 3"` |  |
+| qeCIPipelines.schedules[26].pipeline | string | `"ramen-aws-4-22-multi-dr"` |  |
+| qeCIPipelines.schedules[27].cron | string | `"0 15 22-28 * 3"` |  |
+| qeCIPipelines.schedules[27].pipeline | string | `"ramen-aws-5-0-multi-dr"` |  |
+| qeCIPipelines.schedules[28].cron | string | `"0 15 * * 3"` |  |
+| qeCIPipelines.schedules[28].pipeline | string | `"rag-llm-gitops-aws-4-22-single"` |  |
+| qeCIPipelines.schedules[29].cron | string | `"0 15 * * 3"` |  |
+| qeCIPipelines.schedules[29].pipeline | string | `"rag-llm-gitops-azure-4-22-single"` |  |
 | qeCIPipelines.schedules[2].cron | string | `"0 6 * * 4"` |  |
 | qeCIPipelines.schedules[2].pipeline | string | `"mcg-aws-4-21-multi"` |  |
+| qeCIPipelines.schedules[30].cron | string | `"0 18 * * 3"` |  |
+| qeCIPipelines.schedules[30].pipeline | string | `"rag-llm-gitops-aws-5-0-single"` |  |
+| qeCIPipelines.schedules[31].cron | string | `"0 18 * * 3"` |  |
+| qeCIPipelines.schedules[31].pipeline | string | `"rag-llm-gitops-azure-5-0-single"` |  |
+| qeCIPipelines.schedules[32].cron | string | `"0 18 * * 4"` |  |
+| qeCIPipelines.schedules[32].pipeline | string | `"rag-quickstart-aws-4-22-single"` |  |
+| qeCIPipelines.schedules[33].cron | string | `"0 18 * * 4"` |  |
+| qeCIPipelines.schedules[33].pipeline | string | `"rag-quickstart-aws-5-0-single"` |  |
+| qeCIPipelines.schedules[34].cron | string | `"0 18 * * 5"` |  |
+| qeCIPipelines.schedules[34].pipeline | string | `"maas-quickstart-aws-4-22-single"` |  |
+| qeCIPipelines.schedules[35].cron | string | `"0 18 * * 5"` |  |
+| qeCIPipelines.schedules[35].pipeline | string | `"maas-quickstart-aws-5-0-single"` |  |
 | qeCIPipelines.schedules[3].cron | string | `"0 7 * * 4"` |  |
 | qeCIPipelines.schedules[3].pipeline | string | `"mcg-azure-4-20-multi"` |  |
 | qeCIPipelines.schedules[4].cron | string | `"0 7 * * 4"` |  |
@@ -180,4 +218,4 @@ This chart is used to serve as the template for Validated Patterns Charts
 | toolsImage | string | `"image-registry.openshift-image-registry.svc:5000/openshift/tools"` |  |
 
 ----------------------------------------------
-Autogenerated from chart metadata using [helm-docs v1.14.2](https://github.com/norwoodj/helm-docs/releases/v1.14.2)
+Autogenerated from chart metadata using [helm-docs v1.15.1](https://github.com/norwoodj/helm-docs/releases/v1.15.1)
