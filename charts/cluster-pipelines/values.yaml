@@ -219,6 +219,20 @@ qeCIPipelines:
       secrets:
         - maas-quickstart-secret-values-file
 
+    secure-agent-workspace:
+      repo: https://github.com/validatedpatterns-sandbox/secure-agent-workspace.git
+      platforms:
+        aws: {}
+      flavors:
+        single:
+          clusterGroup: prod
+      ocp_versions:
+        - "4.22"
+        - "5.0"
+      secrets:
+        - saw-secret-values-file
+      extraHelmOpts: "--set global.extraValueFiles[0]=/values-ci.yaml"
+
   patternsOperator:
     baseUploadRegistry: quay.io/validatedpatterns/vp-qe-ci
     operatorRepo: https://github.com/validatedpatterns/patterns-operator
@@ -232,6 +246,7 @@ qeCIPipelines:
       - "4.21"
       - "4.22"
       - "5.0"
+
   scheduleDefaults:
     suspend: false
     concurrencyPolicy: Forbid
@@ -339,3 +354,9 @@ qeCIPipelines:
       cron: "0 18 * * 5" # Fri 18:00 UTC
     - pipeline: maas-quickstart-aws-5-0-single
       cron: "0 18 * * 5" # Fri 18:00 UTC
+
+    ## Secure Agent Workspace
+    - pipeline: secure-agent-workspace-aws-4-22-single
+      cron: "0 15 * * 2" # Tue 15:00 UTC
+    - pipeline: secure-agent-workspace-aws-5-0-single
+      cron: "0 15 * * 2" # Tue 15:00 UTC
