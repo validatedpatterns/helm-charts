@@ -1,6 +1,6 @@
 # cluster-pipelines
 
-![Version: 0.0.23](https://img.shields.io/badge/Version-0.0.23-informational?style=flat-square)
+![Version: 0.0.25](https://img.shields.io/badge/Version-0.0.25-informational?style=flat-square)
 
 A Helm chart that deploys cluster provisioning pipelines
 
@@ -118,6 +118,13 @@ This chart is used to serve as the template for Validated Patterns Charts
 | qeCIPipelines.patterns.ramen.platforms.aws.spokeSecondaryRegion | string | `"us-east-2"` |  |
 | qeCIPipelines.patterns.ramen.repo | string | `"https://github.com/validatedpatterns/ramendr-starter-kit.git"` |  |
 | qeCIPipelines.patterns.ramen.secrets[0] | string | `"ramendr-secret-values-file"` |  |
+| qeCIPipelines.patterns.secure-agent-workspace.extraHelmOpts | string | `"--set global.extraValueFiles[0]=/values-ci.yaml"` |  |
+| qeCIPipelines.patterns.secure-agent-workspace.flavors.single.clusterGroup | string | `"prod"` |  |
+| qeCIPipelines.patterns.secure-agent-workspace.ocp_versions[0] | string | `"4.22"` |  |
+| qeCIPipelines.patterns.secure-agent-workspace.ocp_versions[1] | string | `"5.0"` |  |
+| qeCIPipelines.patterns.secure-agent-workspace.platforms.aws | object | `{}` |  |
+| qeCIPipelines.patterns.secure-agent-workspace.repo | string | `"https://github.com/validatedpatterns-sandbox/secure-agent-workspace.git"` |  |
+| qeCIPipelines.patterns.secure-agent-workspace.secrets[0] | string | `"saw-secret-values-file"` |  |
 | qeCIPipelines.patterns.travelops.flavors.hosted | object | `{}` |  |
 | qeCIPipelines.patterns.travelops.flavors.single | object | `{}` |  |
 | qeCIPipelines.patterns.travelops.repo | string | `"https://github.com/validatedpatterns/travelops.git"` |  |
@@ -172,13 +179,13 @@ This chart is used to serve as the template for Validated Patterns Charts
 | qeCIPipelines.schedules[22].pipeline | string | `"hypershift-aws-4-22-single"` |  |
 | qeCIPipelines.schedules[23].cron | string | `"0 9 * * 4"` |  |
 | qeCIPipelines.schedules[23].pipeline | string | `"hypershift-aws-5-0-single"` |  |
-| qeCIPipelines.schedules[24].cron | string | `"0 6 22-28 * 3"` |  |
+| qeCIPipelines.schedules[24].cron | string | `"0 6 * * 3"` |  |
 | qeCIPipelines.schedules[24].pipeline | string | `"ramen-aws-4-20-multi-dr"` |  |
-| qeCIPipelines.schedules[25].cron | string | `"0 9 22-28 * 3"` |  |
+| qeCIPipelines.schedules[25].cron | string | `"0 9 * * 3"` |  |
 | qeCIPipelines.schedules[25].pipeline | string | `"ramen-aws-4-21-multi-dr"` |  |
-| qeCIPipelines.schedules[26].cron | string | `"0 12 22-28 * 3"` |  |
+| qeCIPipelines.schedules[26].cron | string | `"0 12 * * 3"` |  |
 | qeCIPipelines.schedules[26].pipeline | string | `"ramen-aws-4-22-multi-dr"` |  |
-| qeCIPipelines.schedules[27].cron | string | `"0 15 22-28 * 3"` |  |
+| qeCIPipelines.schedules[27].cron | string | `"0 15 * * 3"` |  |
 | qeCIPipelines.schedules[27].pipeline | string | `"ramen-aws-5-0-multi-dr"` |  |
 | qeCIPipelines.schedules[28].cron | string | `"0 15 * * 3"` |  |
 | qeCIPipelines.schedules[28].pipeline | string | `"rag-llm-gitops-aws-4-22-single"` |  |
@@ -198,6 +205,10 @@ This chart is used to serve as the template for Validated Patterns Charts
 | qeCIPipelines.schedules[34].pipeline | string | `"maas-quickstart-aws-4-22-single"` |  |
 | qeCIPipelines.schedules[35].cron | string | `"0 18 * * 5"` |  |
 | qeCIPipelines.schedules[35].pipeline | string | `"maas-quickstart-aws-5-0-single"` |  |
+| qeCIPipelines.schedules[36].cron | string | `"0 15 * * 2"` |  |
+| qeCIPipelines.schedules[36].pipeline | string | `"secure-agent-workspace-aws-4-22-single"` |  |
+| qeCIPipelines.schedules[37].cron | string | `"0 15 * * 2"` |  |
+| qeCIPipelines.schedules[37].pipeline | string | `"secure-agent-workspace-aws-5-0-single"` |  |
 | qeCIPipelines.schedules[3].cron | string | `"0 7 * * 4"` |  |
 | qeCIPipelines.schedules[3].pipeline | string | `"mcg-azure-4-20-multi"` |  |
 | qeCIPipelines.schedules[4].cron | string | `"0 7 * * 4"` |  |
