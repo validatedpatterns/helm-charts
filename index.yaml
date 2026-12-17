@@ -1156,6 +1156,25 @@ entries:
       version: 0.0.1
   clustergroup:
     - apiVersion: v2
+      created: "2026-12-17T13:52:06Z"
+      dependencies:
+        - name: vp-rbac
+          repository: https://charts.validatedpatterns.io
+          version: 0.1.*
+      description: A Helm chart to create per-clustergroup ArgoCD applications and any required namespaces or subscriptions.
+      digest: 91236d59f3f30f8f47d4ae15f017feed24106e3b92e5da38fc35860c8960610b
+      home: https://github.com/validatedpatterns/clustergroup-chart
+      icon: https://validatedpatterns.io/images/validated-patterns.png
+      keywords:
+        - pattern
+      maintainers:
+        - email: validatedpatterns@googlegroups.com
+          name: Validated Patterns Team
+      name: clustergroup
+      urls:
+        - https://github.com/validatedpatterns/helm-charts/releases/download/main/clustergroup-0.9.62.tgz
+      version: 0.9.62
+    - apiVersion: v2
       created: "2026-11-26T13:44:15Z"
       dependencies:
         - name: vp-rbac
@@ -5688,4 +5707,4 @@ entries:
       urls:
         - https://github.com/validatedpatterns/helm-charts/releases/download/main/ztwim-0.1.1.tgz
       version: 0.1.1
-generated: "2026-12-17T13:49:09.326191562Z"
+generated: "2026-12-17T13:54:43.56119658Z"
