@@ -220,6 +220,16 @@ entries:
       version: 0.1.0
   acm:
     - apiVersion: v2
+      created: "2026-12-17T13:46:46Z"
+      description: A Helm chart to configure Advanced Cluster Manager for OpenShift.
+      digest: 2937f2bce4fd1d356515e31c9acc381c3b42d73d4933aa4dfee40367440439c6
+      keywords:
+        - pattern
+      name: acm
+      urls:
+        - https://github.com/validatedpatterns/helm-charts/releases/download/main/acm-0.2.13.tgz
+      version: 0.2.13
+    - apiVersion: v2
       created: "2026-11-16T09:36:12Z"
       description: A Helm chart to configure Advanced Cluster Manager for OpenShift.
       digest: 7384e695de55be239f14722334bfd23980930f88993840c349ca49288a3d7993
@@ -5678,4 +5688,4 @@ entries:
       urls:
         - https://github.com/validatedpatterns/helm-charts/releases/download/main/ztwim-0.1.1.tgz
       version: 0.1.1
-generated: "2026-12-16T15:22:50.162338044Z"
+generated: "2026-12-17T13:49:09.326191562Z"
