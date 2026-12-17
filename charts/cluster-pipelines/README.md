@@ -1,6 +1,6 @@
 # cluster-pipelines
 
-![Version: 0.0.25](https://img.shields.io/badge/Version-0.0.25-informational?style=flat-square)
+![Version: 0.0.26](https://img.shields.io/badge/Version-0.0.26-informational?style=flat-square)
 
 A Helm chart that deploys cluster provisioning pipelines
 
@@ -65,6 +65,7 @@ This chart is used to serve as the template for Validated Patterns Charts
 | qeCIPipelines.defaults.utilityContainerImg | string | `"quay.io/validatedpatterns/utility-container"` |  |
 | qeCIPipelines.patterns.ansible-edge.flavors.single | object | `{}` |  |
 | qeCIPipelines.patterns.ansible-edge.platforms.aws | object | `{}` |  |
+| qeCIPipelines.patterns.ansible-edge.platforms.azure | object | `{}` |  |
 | qeCIPipelines.patterns.ansible-edge.repo | string | `"https://github.com/validatedpatterns/ansible-edge-gitops.git"` |  |
 | qeCIPipelines.patterns.ansible-edge.secrets[0] | string | `"aeg-secret-values-file"` |  |
 | qeCIPipelines.patterns.ansible-edge.secrets[1] | string | `"aeg-aap-manifest-file"` |  |

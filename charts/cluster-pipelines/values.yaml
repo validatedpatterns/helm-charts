@@ -112,6 +112,7 @@ qeCIPipelines:
       repo: https://github.com/validatedpatterns/ansible-edge-gitops.git
       platforms: #if empty, or unset it will be the defaults.platforms
         aws: {}
+        azure: {}
       flavors:
         single: {}
       # Pre-created Secrets in qeCIPipelines.defaults.namespace;

@@ -880,6 +880,17 @@ entries:
       version: 0.0.1
   cluster-pipelines:
     - apiVersion: v2
+      created: "2026-12-17T15:32:15Z"
+      description: A Helm chart that deploys cluster provisioning pipelines
+      digest: d25d7bc87ca14e5a3cc25662b884d2f35a29e6bd055577be2fa0dd4156a7ef06
+      keywords:
+        - pattern
+        - pipelines
+      name: cluster-pipelines
+      urls:
+        - https://github.com/validatedpatterns/helm-charts/releases/download/main/cluster-pipelines-0.0.26.tgz
+      version: 0.0.26
+    - apiVersion: v2
       created: "2026-12-16T14:49:07Z"
       description: A Helm chart that deploys cluster provisioning pipelines
       digest: 4bbe9a84e0e61ae2ef132f4cb6bfdd23469e0c1c55ea6afa32bc2b48a495b6a5
@@ -5707,4 +5718,4 @@ entries:
       urls:
         - https://github.com/validatedpatterns/helm-charts/releases/download/main/ztwim-0.1.1.tgz
       version: 0.1.1
-generated: "2026-12-17T13:54:43.56119658Z"
+generated: "2026-12-17T15:34:55.863575322Z"
