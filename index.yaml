@@ -4655,6 +4655,16 @@ entries:
       version: 0.1.0
   regionaldr-with-virt:
     - apiVersion: v2
+      created: "2026-12-18T16:36:03Z"
+      description: A Helm chart to deploy RegionalDR configuration including virtualization
+      digest: 93189fae5d0a5b583019f3ee39a519c7fff60699e14d425f34ebc20a50b54b0d
+      keywords:
+        - pattern
+      name: regionaldr-with-virt
+      urls:
+        - https://github.com/validatedpatterns/helm-charts/releases/download/main/regionaldr-with-virt-0.1.6.tgz
+      version: 0.1.6
+    - apiVersion: v2
       created: "2026-11-20T17:26:07Z"
       description: A Helm chart to deploy RegionalDR configuration including virtualization
       digest: d4f9f03bbd71e315683dff54c39f440525e9af3ab360e01448fc975c0e41a0f2
@@ -5740,4 +5750,4 @@ entries:
       urls:
         - https://github.com/validatedpatterns/helm-charts/releases/download/main/ztwim-0.1.1.tgz
       version: 0.1.1
-generated: "2026-12-17T20:33:30.543292976Z"
+generated: "2026-12-18T16:39:56.680383223Z"
